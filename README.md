@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="#download"><img src="https://img.shields.io/badge/Download_Notepad_Pro_1.0.2-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Download Notepad Pro 1.0.2"></a>
+  <a href="#download"><img src="https://img.shields.io/badge/Download_Notepad_Pro_1.1.0-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Download Notepad Pro 1.1.0"></a>
 </p>
 
 <p align="center">
@@ -40,9 +40,7 @@ of the memory of an Electron editor, and never touches the network. No telemetry
 placeholders — every menu item, shortcut, and setting does something.
 
 > [!NOTE]
-> **New in 1.0.2:** syntax highlighting is fixed in C#, HTML, and XML, and several theme rules now
-> render correctly, including CSS hex colors, Rust attributes, and Markdown headings.
-> See the [changelog](CHANGELOG.md) for details.
+> **New in 1.1.0:** the installer now adds Notepad Pro to your `PATH` (use `-NoPath` to skip), registers it in Windows Settings > Installed apps, and both scripts support `-Help`.
 
 ## Screenshots
 
@@ -131,7 +129,7 @@ placeholders — every menu item, shortcut, and setting does something.
 | Asset | Description |
 | --- | --- |
 | `NotepadPro.exe` | Portable single file. Double-click and go — no installation required. |
-| `NotepadPro-1.0.2-win-x64.zip` | Portable bundle: executable, README, license, and install/uninstall scripts. |
+| `NotepadPro-1.1.0-win-x64.zip` | Portable bundle: executable, README, license, and install/uninstall scripts. |
 | `SHA256SUMS.txt` | SHA-256 checksums for both downloads. |
 
 **Requirements:** Windows 10 or 11, 64-bit. The executable is self-contained, so the .NET runtime is
@@ -229,7 +227,7 @@ dotnet publish src\NotepadPro\NotepadPro.csproj -c Release -o dist `
 
 The published executable is `dist\NotepadPro.exe` (about 70 MB, self-contained).
 
-Pushing a tag such as `v1.0.2` runs the [release workflow](.github/workflows/release.yml), which
+Pushing a tag such as `v1.1.0` runs the [release workflow](.github/workflows/release.yml), which
 rebuilds, retests, packages the zip, and publishes a GitHub release with checksums.
 
 ## Project layout

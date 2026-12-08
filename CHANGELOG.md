@@ -21,7 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `PATH` is now edited directly in the registry, preserving existing `%VAR%` entries and the value type, and the change is broadcast so new terminals pick it up.
 
 Thanks to @Hoang-Long2012 for the contribution in #1.
-## [1.0.2] - 2026-11-05
+## [1.1.0] - 2026-11-05
 
 ### Fixed
 
