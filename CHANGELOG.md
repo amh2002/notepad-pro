@@ -4,7 +4,23 @@ All notable changes to Notepad Pro are documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+## [1.1.0] - 2026-12-08
 
+### Added
+
+- The installer now adds the installation directory to the user's `PATH` by default, so `NotepadPro` can be launched from any terminal. Use `-NoPath` to skip this.
+- The installer copies `uninstall.ps1`, `README.md`, `LICENSE` and `CHANGELOG.md` into the installation directory.
+- Notepad Pro is registered with Windows and appears in Settings > Installed apps with its name, version, publisher, icon, size and an uninstall command.
+- `-Help` switch (aliases `-h` and `-?`) for both `install.ps1` and `uninstall.ps1`.
+- Installer and uninstaller errors are now shown in a message box, so failures are visible when launched from Windows Settings.
+
+### Changed
+
+- The uninstaller removes the installation directory first and reports a clear error if it cannot be deleted. The Windows uninstall entry is removed last.
+- The uninstaller also removes the installation directory from the user's `PATH` and reports when nothing is installed.
+- `PATH` is now edited directly in the registry, preserving existing `%VAR%` entries and the value type, and the change is broadcast so new terminals pick it up.
+
+Thanks to @Hoang-Long2012 for the contribution in #1.
 ## [1.0.2] - 2026-11-05
 
 ### Fixed
