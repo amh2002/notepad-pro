@@ -128,6 +128,12 @@ if ($envKey) {
     }
 }
 
+try {
+    # Broadcast WM_SETTINGCHANGE so Explorer and new terminals pick up the change
+    [Environment]::SetEnvironmentVariable('NOTEPADPRO_REFRESH', '1', 'User')
+    [Environment]::SetEnvironmentVariable('NOTEPADPRO_REFRESH', $null, 'User')
+} catch { }
+
 # Remove from current PowerShell session PATH
 if ($env:PATH) {
     $normalizedInstallDir = $InstallDir.TrimEnd('\', '/')

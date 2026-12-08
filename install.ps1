@@ -221,6 +221,11 @@ if (-not $NoPath) {
     } finally {
         $envKey.Close()
     }
+        try {
+        # Broadcast WM_SETTINGCHANGE so Explorer and new terminals pick up the new PATH
+        [Environment]::SetEnvironmentVariable('NOTEPADPRO_REFRESH', '1', 'User')
+        [Environment]::SetEnvironmentVariable('NOTEPADPRO_REFRESH', $null, 'User')
+    } catch {}
 
     # Update PATH in current PowerShell session
     $sessionEntries = if ($env:PATH) {
